@@ -36,4 +36,57 @@ print(acct1.balance)           # Output: 1050.0
 
 In this example, both `acct1` and `acct2` share the same `interest_rate` class variable, which is set to `0.05`. When we call the `add_interest` method on `acct1`, it uses the `BankAccount.interest_rate` class variable to calculate the interest to be added.
 
-This is just a simple example, but it demonstrates how a class variable can be defined and used to store data that is shared by all instances of a class.
+This demonstrates how a class variable can be defined and used to store data that is shared by all instances of a class.
+
+Here's an example of how a class variable can be defined in C++:
+
+```
+#include <iostream>
+using namespace std;
+
+class BankAccount {
+public:
+    static double interestRate;
+
+    BankAccount(double balance) {
+        this->balance = balance;
+    }
+
+    void addInterest() {
+        balance += balance * interestRate;
+    }
+
+    double getBalance() {
+        return balance;
+    }
+
+private:
+    double balance;
+};
+
+double BankAccount::interestRate = 0.05;
+
+int main() {
+    BankAccount acct1(1000);
+    BankAccount acct2(5000);
+
+    cout << "Acct1 balance: " << acct1.getBalance() << endl;
+    cout << "Acct2 balance: " << acct2.getBalance() << endl;
+
+    acct1.addInterest();
+
+    cout << "Acct1 balance after interest: " << acct1.getBalance() << endl;
+
+    return 0;
+}
+```
+
+In this example, we define a class called `BankAccount` that has a class variable called `interestRate`. We use the `static` keyword to indicate that this variable is shared by all instances of the class.
+
+We also define a constructor that takes a `balance` argument and initializes the `balance` attribute of a new object. We define a `addInterest` method that adds interest to the account balance using the `interestRate` class variable. Finally, we define a `getBalance` method that returns the account balance.
+
+We initialize the `interestRate` class variable to `0.05` outside of the class definition, and access it using the scope resolution operator `BankAccount::` in the `addInterest` method.
+
+We create two new `BankAccount` objects called `acct1` and `acct2`, and print their initial balances using the `getBalance` method. We call the `addInterest` method on `acct1`, which adds interest to its balance using the `interestRate` class variable. We then print the updated balance of `acct1`.
+
+This is just a simple example, but it demonstrates how a class variable can be defined and used to store data that is shared by all instances of a class in C++.
