@@ -9,6 +9,17 @@ There are various types of abstraction in computer science, such as data abstrac
 
 Overall, abstraction is an important tool for managing complexity in computer systems and is used extensively in software development to improve software design, maintainability, and scalability.
 
+
+
 <img width="755" alt="image" src="https://user-images.githubusercontent.com/123034903/235331197-21671736-0456-4273-96c2-f3aa9d71c43f.png">
 
+
+
 <img width="761" alt="image" src="https://user-images.githubusercontent.com/123034903/235331254-aba61b0f-c8a6-4c9e-b5b6-f3a9c2441086.png">
+
+
+
+<img width="1199" alt="image" src="https://user-images.githubusercontent.com/123034903/235331410-1b34a0fc-0d7c-4412-9ec5-8bdc1c54fa0e.png">
+
+
+<img width="1195" alt="image" src="https://user-images.githubusercontent.com/123034903/235331422-bb409307-a72f-4d5d-a9ab-d5ab7e8a46be.png">
