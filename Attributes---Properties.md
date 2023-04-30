@@ -40,35 +40,7 @@ We then create a new Person object called person1 with the name "John" and age 3
 
 C++ Example code:
 
-#include <iostream>
-#include <string>
-using namespace std;
-
-class Person {
-public:
-    string name;
-    int age;
-
-    void say_hello() {
-        cout << "Hello, my name is " << name << " and I am " << age << " years old." << endl;
-    }
-};
-
-int main() {
-    // Create a new person object and set its attributes
-    Person person1;
-    person1.name = "John";
-    person1.age = 30;
-
-    // Access the attributes of the person object
-    cout << person1.name << endl;  // Output: "John"
-    cout << person1.age << endl;   // Output: 30
-
-    // Call a method on the person object that uses its attributes
-    person1.say_hello();  // Output: "Hello, my name is John and I am 30 years old."
-
-    return 0;
-}
+<img width="504" alt="image" src="https://user-images.githubusercontent.com/123034903/235331904-29d2096b-6fe9-487f-adf4-2fab9a72c3a9.png">
 
 In this example, we define a class called Person that has two attributes: name and age. These attributes are declared as public member variables, which means they can be accessed and modified from outside the class.
 
